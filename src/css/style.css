@@ -1,0 +1,252 @@
+/* ==== STYLE UMUM ==== */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f8a9d2;
+  color: #3a2a2a;
+}
+
+h2.judul {
+  background-color: #c9b9ff;
+  color: #7c3434;
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 12px;
+  font-size: 2rem;
+  text-transform: uppercase;
+  margin-top: 80px;
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  background-color: #e4b3f9;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 10px 0;
+  margin: 0;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #5a2c6d;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ff66b2;
+}
+
+/* ==== PROFIL ==== */
+.profil .text {
+  flex: 1;
+  text-align: left;
+  max-width: 600px;
+}
+
+/* GAMBAR DI KANAN */
+.profil .image {
+  flex: 1;
+  text-align: right;
+}
+
+.profil .image img {
+  width: 300px;
+  border-radius: 15px;
+  position: relative;
+  top: -20px; /* naik sedikit ke atas */
+  right: 0;
+  transition: transform 0.3s ease;
+}
+
+.profil .image img:hover {
+  transform: scale(1.05);
+}
+
+/* ==== RESPONSIVE UNTUK HP ==== */
+@media (max-width: 768px) {
+  .profil .container {
+    flex-direction: column-reverse; /* teks di atas, gambar di bawah */
+    text-align: center;
+  }
+
+  .profil .image {
+    text-align: center;
+  }
+
+  .profil .image img {
+    width: 80%;
+    top: 0;
+  }
+
+  .profil .text {
+    text-align: center;
+  }
+}
+
+.profil {
+  padding: 100px 50px;
+  background: linear-gradient(to right, #5e77ff, #ff5eb8);
+  color: #000;
+  text-align: center;
+}
+
+.profil .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.profil .text {
+  max-width: 600px;
+  text-align: left;
+}
+
+/* ==== ABOUT ==== */
+.about {
+  padding: 120px 50px;
+  background-color: #f2a8c2;
+}
+
+.about .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.about .text {
+  flex: 1;
+  text-align: left;
+  max-width: 600px;
+}
+
+/* GAMBAR DI KANAN */
+.about .image {
+  flex: 1;
+  text-align: right;
+}
+
+.about .image img {
+  width: 300px;
+  border-radius: 15px;
+  position: relative;
+  top: -20px; /* naik sedikit ke atas */
+  right: 0;
+  transition: transform 0.3s ease;
+}
+
+.profil .image img:hover {
+  transform: scale(1.05);
+}
+
+/* ==== RESPONSIVE UNTUK HP ==== */
+@media (max-width: 768px) {
+  .profil .container {
+    flex-direction: column-reverse; /* teks di atas, gambar di bawah */
+    text-align: center;
+  }
+
+  .profil .image {
+    text-align: center;
+  }
+
+  .profil .image img {
+    width: 80%;
+    top: 0;
+  }
+
+  .profil .text {
+    text-align: center;
+  }
+}
+
+
+/* ==== WORKS ==== */
+.workss {
+  text-align: center;
+  padding: 120px 50px;
+  background-color: #f7b1d0;
+}
+
+.workss .box {
+  background-color: #c0bec7;
+  padding: 30px;
+  border-radius: 15px;
+  margin-top: 20px;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+/* ==== SKILL ==== */
+.skill {
+  text-align: center;
+  padding: 120px 50px;
+  background-color: #f4a9d6;
+}
+
+.skill .content {
+  background-color: #c4b6f2;
+  margin: 40px auto;
+  padding: 25px;
+  border-radius: 15px;
+  width: 80%;
+  text-align: left;
+}
+
+/* ==== CONTACT ==== */
+.contact {
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  padding: 80px;
+   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 50px;
+  justify-content: center;
+}
+.contact-box {
+  background: #e68fd0;
+  padding: 20px 40px;
+  border-radius: 40px;
+  font-weight: bold;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  color: black;
+}
+.contact-box img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+.contact {
+  text-align: center;
+  padding: 120px 50px;
+  background-color: #f5a7cc;
+}
+
+.contact .info {
+  background-color: #fbd0e1;
+  padding: 30px;
+  width: 60%;
+  margin: 30px auto;
+  border-radius: 15px;
+  font-size: 1.1rem;
+}
